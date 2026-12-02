@@ -28,9 +28,8 @@ See Project_brief for more info
 
 ## Month 3: geospatial Python and automation 
 - Week 10: GeoPandas exploration, join and maps
-<<<<<<< HEAD
-Week 11: CRS and spatial operations. Reprojected to EPSG: 32631 and measured [what you measured].
 -  Week 11: CRS and spatial operations. Reprojected to EPSG:[32631] and measured distance in nearest facilities in km.
 - Week 12: Rasters. Computed ndvi for ibadan north and summarised it per wards.
+- Week 13: Batch processing. my_batch.py processes skipped for every file in a folder and logs each run.
 
 
