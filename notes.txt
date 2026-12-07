@@ -1,0 +1,11 @@
+Number of rows: 30
+Columns: ['fid', 'id', 'Location', 'LGA', 'height', 'DBH', 'Key', 'Date']
+smallest value: 0.3
+largest value: 2.64
+Count value: 30
+smallest value: 0.3
+largest value: 2.64
+Count value: 30
+{'smallest value': 0.3, 'largest value': 2.64, 'Count value': 30}
+DBH result: {'smallest value': 0.3, 'largest value': 2.64, 'Count value': 30}
+height result: {'smallest value': 3.21, 'largest value': 6.48, 'Count value': 22}

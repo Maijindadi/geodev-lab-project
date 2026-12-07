@@ -1,13 +1,13 @@
 import csv
 
-with open ("mytree.csv", encoding ="utf-8-sig") as f:
+with open ("mytree_partial_heights.csv", encoding ="utf-8-sig") as f:
     reader = csv.DictReader(f)
     rows = list(reader)
 print("Number of rows:", len(rows))
 print("Columns:", list(rows[0].keys()))
 
 
-with open ("mytree.csv", encoding ="utf-8-sig") as f:
+with open ("mytree_partial_heights.csv", encoding ="utf-8-sig") as f:
     reader = csv.DictReader(f)
 
 values = []
@@ -20,7 +20,7 @@ print("largest value:", max(values))
 print("Count value:", len(values))
 
 
-with open ("mytree.csv", encoding ="utf-8-sig") as f:
+with open ("mytree_partial_heights.csv", encoding ="utf-8-sig") as f:
     reader = csv.DictReader(f)
 
 values = []

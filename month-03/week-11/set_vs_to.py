@@ -9,4 +9,4 @@ print("after to_crs", projected.geometry.iloc[0].exterior.coords[0])
 
 wrongly_labelled = wards.set_crs(epsg=32631, allow_override=True)
 print("after set_crs", wrongly_labelled.geometry.iloc[0].exterior.coords[0])
-print("labelled now say:", wrongly_labelled.crs)
+print("labelled")
