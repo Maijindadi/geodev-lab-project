@@ -36,7 +36,6 @@ logging.basicConfig(
 logging.getLogger("pyogrio").setLevel(logging.WARNING)
 log = logging.getLogger("pipeline")  
 
-
 def load():
     """Read every input and report how many rows each one has."""
     wards = wt.load_layer(WARDS, WARDS_LAYER)
