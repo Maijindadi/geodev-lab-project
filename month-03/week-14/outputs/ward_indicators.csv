@@ -1,13 +1,36 @@
-ward_name,lga_name,state,area_km2,facilities,nearest_km,pct_beyond_2km,mean_elev_m,mean_ndvi,population_2024
-Agodi,Ibadan North,Oyo,4.88,5,0.43,0.0,272.8,0.397,31200
-Bodija,Ibadan North,Oyo,4.88,7,0.3,0.0,220.1,0.62,45500
-Sabo,Ibadan North,Oyo,4.88,9,0.24,0.0,273.9,0.371,28800
-Mokola,Ibadan North,Oyo,4.88,5,0.41,0.0,254.4,0.457,39100
-Oke-Aremo,Ibadan North,Oyo,4.88,8,0.35,0.0,201.6,0.66,22400
-Yemetu,Ibadan North,Oyo,4.88,5,0.12,0.0,255.4,0.434,26700
-Inalende,Ibadan North,Oyo,4.88,2,0.47,0.0,235.9,0.651,19800
-Oke-Are,Ibadan North,Oyo,4.88,0,1.68,29.8,183.0,0.795,24300
-Basorun,Ibadan North,Oyo,4.88,0,1.66,37.9,236.8,0.634,35600
-Ashi,Ibadan North,Oyo,4.88,0,2.67,85.3,217.5,0.309,18900
-Samonda,Ibadan North,Oyo,4.88,0,3.53,100.0,164.5,0.554,41200
-Agbowo,Ibadan North,Oyo,4.88,0,3.87,100.0,218.4,0.279,52300
+OBJECTID,country,iso3,state,statecode,lga,lga_alt_na,ward,ward_alt_n,multipart_,source,date,area_sqkm,area_wrong,area_km2,facilities,nearest_km,pct_beyond_2km,mean_elev_m,pop_est,people_per_facility
+2544.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Agbeyangi/Gbadamu,"Agbeyangi, Agbeyangi/Abadamu, Agbeyangi/Gbadamu/Osin",1.0,CIESIN,2026-03-31,128.0,128118884.2,128.14,1,1.3,90.2,326.5,25555,25555.0
+2545.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Apado,,1.0,CIESIN,2026-03-31,104.0,104251009.5,104.28,1,4.07,89.1,282.3,58666,58666.0
+2546.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Are I,Magaji Are 1,1.0,CIESIN,2026-03-31,1.0,732958.354,0.73,1,0.24,0.0,308.4,525354,525354.0
+2547.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Are II,"Magaji Are 2, Magaji Are 11",1.0,CIESIN,2026-03-31,9.0,9075038.929,9.07,1,1.07,7.3,307.2,536622,536622.0
+2548.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Gambari I,,1.0,CIESIN,2026-03-31,0.0,223427.34,0.22,1,0.15,0.0,299.5,633322,633322.0
+2549.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Gambari II,"Bologun Gambari 11, Balogun Gambari 11",1.0,CIESIN,2026-03-31,1.0,1111227.969,1.11,2,0.27,0.0,281.0,632547,316274.0
+2550.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Ibagun,,2.0,CIESIN,2026-03-31,19.0,19097984.72,19.1,3,2.15,53.2,285.6,863321,287774.0
+2551.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Iponrin,,1.0,CIESIN,2026-03-31,67.0,67063554.52,67.08,1,3.2,82.3,317.1,58963,58963.0
+2552.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Marafa/Pepele,Marafa/Pepete,1.0,CIESIN,2026-03-31,106.0,105957411.4,105.99,2,1.11,74.6,268.5,23214,11607.0
+2553.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Maya/Ileapa,"Maya Ile Apa, Maya/Ile-Apa, Maya/Ile Apa",1.0,CIESIN,2026-03-31,73.0,72730703.05,72.73,4,2.48,50.9,353.1,126525,31631.0
+2554.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Oke Oyi/Oke-Ose/Alalubosa,"Oke Oyi/Oke Ose/Alalubosa, Oke-Oyi/Oke Ose, Oke Oyi/Oke Ose",1.0,CIESIN,2026-03-31,98.0,98132076.34,98.14,3,2.02,72.1,357.3,21255,7085.0
+2555.0,Nigeria,NGA,Kwara,KW,Ilorin East,Ilorin-East,Zango I,Zango,1.0,CIESIN,2026-03-31,1.0,1265525.983,1.27,2,0.22,0.0,279.3,763214,381607.0
+2556.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Akanbi I,Akanbi -1,1.0,CIESIN,2026-03-31,42.0,41702691.97,41.71,3,2.5,45.6,379.9,8963214,2987738.0
+2557.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Akanbi II,Akanbi -11,1.0,CIESIN,2026-03-31,44.0,43572897.58,43.58,1,1.32,57.7,366.0,896321,896321.0
+2558.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Akanbi III,Akanbi -111,1.0,CIESIN,2026-03-31,21.0,20791322.91,20.79,5,1.04,3.0,344.8,8521546,1704309.0
+2559.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Akanbi IV,Akanbi -1 V,1.0,CIESIN,2026-03-31,67.0,66514276.59,66.51,3,1.41,56.1,331.8,963214,321071.0
+2560.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Akanbi V,Akanbi -V,1.0,CIESIN,2026-03-31,78.0,77857763.69,77.85,6,1.75,54.0,300.5,963214,160536.0
+2561.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Balogun Fulani I,Balogun-Fulani 1,1.0,CIESIN,2026-03-31,0.0,407817.7,0.41,1,0.32,0.0,307.7,863214,863214.0
+2562.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Balogun Fulani II,Balogun-Fulani 11,1.0,CIESIN,2026-03-31,0.0,282024.061,0.28,3,0.28,0.0,294.9,856321,285440.0
+2563.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Balogun Fulani III,Balogun-Fulani 111,1.0,CIESIN,2026-03-31,0.0,428899.23,0.43,0,0.18,0.0,280.4,863225,
+2564.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Oka-Ogun,"Oke-Ogun, Oke Ogun",1.0,CIESIN,2026-03-31,0.0,427163.758,0.43,3,0.07,0.0,292.9,3254,1085.0
+2565.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Okaka I,,1.0,CIESIN,2026-03-31,1.0,592808.419,0.59,1,0.15,0.0,282.7,23698,23698.0
+2566.0,Nigeria,NGA,Kwara,KW,Ilorin South,Ilorin-South,Okaka II,Okaka 11,1.0,CIESIN,2026-03-31,0.0,357716.249,0.36,0,0.44,0.0,292.0,85634,
+2567.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Adewole,,1.0,CIESIN,2026-03-31,16.0,16258015.59,16.26,2,2.59,54.3,333.8,1028963,514482.0
+2568.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Ajikobi,,1.0,CIESIN,2026-03-31,1.0,1377096.128,1.38,2,0.44,0.0,318.5,1023698,511849.0
+2569.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Alanamu,Balogun Alanamu Central,1.0,CIESIN,2026-03-31,2.0,1676292.994,1.68,1,0.49,0.0,312.4,1236558,1236558.0
+2570.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Baboko,,1.0,CIESIN,2026-03-31,1.0,930545.694,0.93,1,0.49,0.0,298.2,236548,236548.0
+2571.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Badari,,1.0,CIESIN,2026-03-31,1.0,858783.732,0.86,1,0.55,0.0,294.0,23654,23654.0
+2572.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,M/Ngeri,"Magaji Geri, Magaji Ngeri",3.0,CIESIN,2026-03-31,3.0,2931290.343,2.93,1,1.09,0.0,315.3,1236987,1236987.0
+2573.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Ogidi,,1.0,CIESIN,2026-03-31,1.0,1168275.327,1.17,1,0.58,0.0,302.8,862549,862549.0
+2574.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Oju-Ekun,"Zarumi/Ojueku, Ojuekun/Zarumi",1.0,CIESIN,2026-03-31,3.0,2989956.529,2.99,2,0.92,0.0,304.2,896325,448162.0
+2575.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Oko-Erin,"Oko Erin, Okoerin",1.0,CIESIN,2026-03-31,26.0,25763921.07,25.76,3,2.03,28.0,305.3,523145,174382.0
+2576.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Oloje,,1.0,CIESIN,2026-03-31,4.0,3758588.851,3.76,1,0.28,0.0,304.3,569845,569845.0
+2577.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Ubandawaki,,1.0,CIESIN,2026-03-31,10.0,9985155.359,9.98,2,1.4,26.9,325.2,563214,281607.0
+2578.0,Nigeria,NGA,Kwara,KW,Ilorin West,Ilorin-West,Wara/Osin/Egbejila,Warrah/Egbe Jila/Oshin,1.0,CIESIN,2026-03-31,81.0,80755986.13,80.75,4,2.26,53.7,320.5,23684,5921.0
